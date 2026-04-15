@@ -14,7 +14,7 @@ I build on the web with a focus on structure, interaction, and clear state flow.
 
 ## Tech Stack
 ### Frontend
-![Frontend](https://skillicons.dev/icons?i=javascript,html,css,react,ts,nextjs,vue,tailwind,astro)
+![Frontend](https://skillicons.dev/icons?i=react,ts,nextjs,vue,tailwind,bootstrap,astro)
 
 ### Backend
 ![Backend](https://skillicons.dev/icons?i=postgres,express,fastapi,spring)
@@ -23,7 +23,7 @@ I build on the web with a focus on structure, interaction, and clear state flow.
 ![Tools](https://skillicons.dev/icons?i=git,github,vscode,figma)
 
 ### Platform
-![Platform](https://skillicons.dev/icons?i=aws,vercel,githubactions,netlify)
+![Platform](https://skillicons.dev/icons?i=vercel,githubactions,netlify)
 
 ## Links
 - Portfolio -> https://dvmbr.github.io
